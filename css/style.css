@@ -1,0 +1,24 @@
+
+
+h1 {
+    color: blue;
+    font-size: 40px;
+    font-weight: 400;
+    text-align: center;
+}
+h2 {
+    color: green;
+    font-size: 30px;
+    font-weight: 300;
+    text-align: center;
+}
+p {
+    color: red; /* Define a cor do texto como vermelho */
+    font-size: 20px; /* Define o tamanho da fonte para 20 pixels */
+    font-weight: 600; /* Deixa o texto mais grosso */
+    text-align: center; /* Centraliza o texto horizontalmente */
+    word-spacing: 2px; /* Adiciona um espaçamento de 2 pixels entre as palavras, melhorando a legibilidade */
+    letter-spacing: 1px; /* Adiciona um espaçamento de 2 pixels entre as letras, melhorando a legibilidade */
+    line-height: 1.5; /* Define a altura da linha para 1.5 vezes o tamanho da fonte, melhorando a legibilidade */
+    text-transform: uppercase; /* Transforma o texto para letras maiúsculas */
+}
